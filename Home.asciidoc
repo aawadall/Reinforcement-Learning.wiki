@@ -1,4 +1,4 @@
 Welcome to the ReinforcementLearning wiki!
 
 
-[[Class]]
+[[Class Design]][Class Design]
