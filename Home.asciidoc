@@ -1,5 +1,5 @@
 Welcome to the ReinforcementLearning wiki!
 
 
-
-Class-Design.md[Class Design]
+# Useful Links
+https://github.com/aawadall/Reinforcement-Learning/wiki/Class-Design[Class Design]
